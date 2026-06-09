@@ -1,0 +1,27 @@
+{
+    "Israel": {
+      "capital": "Jerusalem",
+      "language": "Hebrew",
+      "population": 9800000
+    },
+    "France": {
+      "capital": "Paris",
+      "language": "French",
+      "population": 68000000
+    },
+    "Germany": {
+      "capital": "Berlin",
+      "language": "German",
+      "population": 84000000
+    },
+    "Japan": {
+      "capital": "Tokyo",
+      "language": "Japanese",
+      "population": 124000000
+    },
+    "Canada": {
+      "capital": "Ottawa",
+      "language": "English and French",
+      "population": 41000000
+    }
+  }
